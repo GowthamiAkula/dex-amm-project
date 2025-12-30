@@ -1,0 +1,24 @@
+{
+  "name": "dex-amm-project",
+  "version": "1.0.0",
+  "description": "Decentralized Exchange (DEX) with Automated Market Maker (AMM)",
+  "main": "index.js",
+  "scripts": {
+    "test": "hardhat test",
+    "compile": "hardhat compile",
+    "deploy": "hardhat run scripts/deploy.js",
+    "docker:test": "docker build -t dex-amm . && docker run dex-amm"
+  },
+  "keywords": ["DEX", "AMM", "Solidity", "Hardhat", "Uniswap"],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.4.0"
+  },
+  "devDependencies": {
+    "hardhat": "^2.22.2",
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "chai": "^4.5.0",
+    "ethers": "^6.13.2"
+  }
+}
